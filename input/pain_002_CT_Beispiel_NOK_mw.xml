@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pain.002.001.10" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<CstmrPmtStsRpt>
+		<GrpHdr>
+			<MsgId>MSG-SIX-02</MsgId>
+			<CreDtTm>2023-02-23T09:30:48</CreDtTm>
+			<InitgPty>
+				<Id>
+					<OrgId>
+						<AnyBIC>TKZHCHZZXXX</AnyBIC>
+					</OrgId>
+				</Id>
+			</InitgPty>
+		</GrpHdr>
+		<OrgnlGrpInfAndSts>
+			<OrgnlMsgId>MSG-01</OrgnlMsgId>
+			<OrgnlMsgNmId>pain.001.001.09</OrgnlMsgNmId>
+			<GrpSts>PART</GrpSts>
+		</OrgnlGrpInfAndSts>
+		<OrgnlPmtInfAndSts>
+			<OrgnlPmtInfId>PMTINF-02</OrgnlPmtInfId>
+			<PmtInfSts>PART</PmtInfSts>
+			<TxInfAndSts>
+				<OrgnlInstrId>INSTRID-02-02</OrgnlInstrId>
+				<OrgnlEndToEndId>ENDTOENDID-003</OrgnlEndToEndId>
+				<TxSts>RJCT</TxSts>
+				<StsRsnInf>
+					<Rsn>
+						<Cd>CH16</Cd>
+					</Rsn>
+				</StsRsnInf>
+				<OrgnlTxRef>
+					<CdtrAcct>
+						<Id>
+							<IBAN>QQ611904300234567320</IBAN>
+						</Id>
+					</CdtrAcct>
+				</OrgnlTxRef>
+			</TxInfAndSts>
+		</OrgnlPmtInfAndSts>
+	</CstmrPmtStsRpt>
+</Document>

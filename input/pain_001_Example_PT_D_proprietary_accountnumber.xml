@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+(C) Copyright 2022, SIX
+
+Anregungen und Fragen zu diesem Dokument können an das jeweilige Finanzinstitut gerichtet werden. 
+Allgemeine Anregungen können auch bei der SIX Interbank Clearing AG unter folgender Adresse angebracht werden: 
+operations@six-group.com 
+-->
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pain.001.001.09" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:iso:std:iso:20022:tech:xsd:pain.001.001.09 pain.001.001.09.ch.03.xsd">
+	<CstmrCdtTrfInitn>
+		<GrpHdr>
+			<MsgId>MsgId-001</MsgId>
+			<CreDtTm>2020-06-24T14:42:44</CreDtTm>
+			<NbOfTxs>2</NbOfTxs>
+			<CtrlSum>3.60</CtrlSum>
+			<InitgPty>
+				<Nm>Robert Schneider</Nm>
+			</InitgPty>
+		</GrpHdr>
+		<PmtInf>
+			<PmtInfId>PmtInfId-01</PmtInfId>
+			<PmtMtd>TRF</PmtMtd>
+			<BtchBookg>true</BtchBookg>
+			<ReqdExctnDt>
+				<Dt>2020-07-28</Dt>
+			</ReqdExctnDt>
+			<Dbtr>
+				<Nm>Robert Schneider</Nm>
+			</Dbtr>
+			<DbtrAcct>
+				<Id>
+					<IBAN>CH0309000000250090342</IBAN>
+				</Id>
+				<Tp>
+					<Prtry>CWD</Prtry>
+				</Tp>
+			</DbtrAcct>
+			<DbtrAgt>
+				<FinInstnId>
+					<BICFI>POFICHBEXXX</BICFI>
+				</FinInstnId>
+			</DbtrAgt>
+			<CdtTrfTxInf>
+				<PmtId>
+					<InstrId>InstrId-02-01</InstrId>
+					<EndToEndId>EndToEndId-02-01</EndToEndId>
+				</PmtId>
+				<Amt>
+					<InstdAmt Ccy="CHF">1.80</InstdAmt>
+				</Amt>
+				<CdtrAgt>
+					<FinInstnId>
+						<BICFI>CRESCHZZ80A</BICFI>
+					</FinInstnId>
+				</CdtrAgt>
+				<Cdtr>
+					<Nm>Robert Schneider SA</Nm>
+				</Cdtr>
+				<CdtrAcct>
+					<Id>
+						<Othr>
+							<Id>014295803</Id>
+						</Othr>
+					</Id>
+				</CdtrAcct>
+			</CdtTrfTxInf>
+		</PmtInf>
+		<PmtInf>
+			<PmtInfId>PmtInfId-02</PmtInfId>
+			<PmtMtd>TRF</PmtMtd>
+			<BtchBookg>true</BtchBookg>
+			<ReqdExctnDt>
+				<Dt>2020-07-28</Dt>
+			</ReqdExctnDt>
+			<Dbtr>
+				<Nm>Robert Schneider</Nm>
+			</Dbtr>
+			<DbtrAcct>
+				<Id>
+					<IBAN>CH0309000000250090342</IBAN>
+				</Id>
+				<Tp>
+					<Prtry>CWD</Prtry>
+				</Tp>
+			</DbtrAcct>
+			<DbtrAgt>
+				<FinInstnId>
+					<BICFI>POFICHBEXXX</BICFI>
+				</FinInstnId>
+			</DbtrAgt>
+			<CdtTrfTxInf>
+				<PmtId>
+					<InstrId>InstrId-02-01</InstrId>
+					<EndToEndId>EndToEndId-02-01</EndToEndId>
+				</PmtId>
+				<Amt>
+					<InstdAmt Ccy="CHF">1.80</InstdAmt>
+				</Amt>
+				<CdtrAgt>
+					<FinInstnId>
+						<ClrSysMmbId>
+							<ClrSysId>
+								<Cd>CHBCC</Cd>
+							</ClrSysId>
+							<MmbId>07005</MmbId>
+						</ClrSysMmbId>
+					</FinInstnId>
+				</CdtrAgt>
+				<Cdtr>
+					<Nm>Robert Schneider SA</Nm>
+				</Cdtr>
+				<CdtrAcct>
+					<Id>
+						<Othr>
+							<Id>014295803</Id>
+						</Othr>
+					</Id>
+				</CdtrAcct>
+			</CdtTrfTxInf>
+		</PmtInf>
+	</CstmrCdtTrfInitn>
+</Document>

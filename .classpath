@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="lib" path="C:/Projects/SimpleMQ/lib/8/com.ibm.mq.commonservices_8.0.0.201510171438.jar"/>
+	<classpathentry kind="lib" path="C:/Projects/SimpleMQ/lib/8/com.ibm.mq.osgi.allclient_8.0.0.4.jar"/>
+	<classpathentry kind="lib" path="C:/Projects/SimpleMQ/lib/8/com.ibm.mq.osgi.allclientprereqs_8.0.0.4.jar"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>
